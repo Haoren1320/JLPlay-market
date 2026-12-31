@@ -822,9 +822,20 @@
       "name": "夜雨江湖",
       "kind": "vpm",
       "moduleId": "com.yeyujianghu.game",
-      "description": "中国传统武侠竖屏文字刷宝游戏（北城工作室，删档内测）：序章·青溪村→洛阳风云→江南烟雨→塞北黄沙→苗疆毒雾→终章·京城夜雨/华山论剑，91个主线/支线/门派/随机/抉择任务、83个场景、76名人物、15名可入队伙伴（5条情感线、好感五档）、华山/丐帮/峨眉/唐门/五毒等门派武学与技能构筑、83种敌人、装备刷取与打造、9首场景BGM。影视+ VPM模块，竖屏游玩；删档内测后续更新可能清档，导入后如闪退请重启鲸落影视再进入。",
+      "description": "中国传统武侠竖屏文字刷宝游戏：91个任务纵贯青溪村至华山论剑，15名伙伴、六大门派、刷装构筑与羁绊合击。",
       "icon": "./icons/yeyujianghu.png",
       "versions": [
+        {
+          "version": "2.0.0",           "abi": "any",           "url": "https://github.com/Beichenger/yeyujianghu/releases/download/v2.0.0/yeyujianghu-v2.0.0-any.vpm",           "size": 17047608,           "sha256": "c6d8c67375dd29abf3c7204c4a07c90b519e91b74cb8b71a0ae4bc1b62466f1a",           "minSdk": 26,           "sdk": 12,           "publishedAt": "2026-12-31T10:33:42Z",           "notes": "正式发布版：战斗演出与场景氛围升级、自动战斗全自动、大地图捏合缩放、文案精简。"         },         {           "version": "1.7.20",
+          "abi": "any",
+          "url": "https://github.com/Beichenger/yeyujianghu/releases/download/v1.7.20/yeyujianghu-v1.7.20-any.vpm",
+          "size": 16546699,
+          "sha256": "89dcd84cb1e0fc6e32ed5b793aad6c7ad04162826c6fc79dd03d5838ae8fad8d",
+          "minSdk": 26,
+          "sdk": 12,
+          "publishedAt": "2026-12-31T05:31:00Z",
+          "notes": "v1.7.20：57件装备底材专属图标；角色页装备环绕立绘、主武器居中放大；装备详情大图与品质徽章；合击接护盾/荆棘/分类增伤；神兵专属图标与开幕BGM；剧情战斗打不过停留在原节点、练级回来再打，战败结算精简。删档内测，导入闪退重启宿主再进。"
+        },
         {
           "version": "1.7.10",
           "abi": "any",
