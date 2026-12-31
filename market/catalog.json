@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "name": "鲸落影视 JLPlay 插件市场",
   "description": "鲸落影视（JLPlay）自有插件市场订阅源：未内置 koreplugin 插件与本体同批构建、同一正式签名（仅适用于鲸落影视 arm64 版）；kind=vpm 条目为 VPM 模块（自带签名，安装时走 VPM 验签与信任确认，不绑定 guard）。",
-  "updatedAt": "2026-12-31T07:55:25Z",
+  "updatedAt": "2026-12-31T13:41:11Z",
   "mirrors": [
     {
       "name": "GH Proxy · com",
@@ -818,6 +818,27 @@
       ]
     },
     {
+      "id": "jingyu2027",
+      "name": "鲸遇",
+      "kind": "vpm",
+      "moduleId": "io.github.hjdhnx.jingyu2027",
+      "description": "鲸遇：鲸鱼娘傍晚海边骑单车的治愈游戏。沿林荫道、海边长堤、灯塔坡、渔村、花树隧道、星空桥骑向2027广场，收集晚霞光点、贝壳、花瓣与星星，遇见海鸥、乌龟爷爷、小橘猫与小鲸鱼，攒明信片与纪念物、装扮单车、把愿望放进许愿瓶。傍晚渐入夜路，一点点小害怕被车灯与萤火虫化成安心。影视+ VPM 模块，存档保存在本机。 首版美术为真插画场景：傍晚/夜路林荫道双背景、鲸鱼娘透明精灵、萤火虫粒子。",
+      "icon": "./icons/jingyu2027.png",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "abi": "any",
+          "url": "https://github.com/hjdhnx/jingyu2027/releases/download/module-v1.0.0/jingyu2027-v1.0.0-any.vpm",
+          "size": 1174150,
+          "sha256": "ad81528e6fffb1217c248ceec74e720cccefb3074fbaac30d86aa019f73b4ff6",
+          "minSdk": 26,
+          "sdk": 12,
+          "publishedAt": "2026-12-31T13:41:11Z",
+          "notes": "首版：7段海边骑行路线、沿途遇见、秘密观景点、装扮兑换、许愿瓶与2027广场烟花。"
+        }
+      ]
+    },
+    {
       "id": "yeyujianghu",
       "name": "夜雨江湖",
       "kind": "vpm",
@@ -826,7 +847,18 @@
       "icon": "./icons/yeyujianghu.png",
       "versions": [
         {
-          "version": "2.0.0",           "abi": "any",           "url": "https://github.com/Beichenger/yeyujianghu/releases/download/v2.0.0/yeyujianghu-v2.0.0-any.vpm",           "size": 17047608,           "sha256": "c6d8c67375dd29abf3c7204c4a07c90b519e91b74cb8b71a0ae4bc1b62466f1a",           "minSdk": 26,           "sdk": 12,           "publishedAt": "2026-12-31T10:33:42Z",           "notes": "正式发布版：战斗演出与场景氛围升级、自动战斗全自动、大地图捏合缩放、文案精简。"         },         {           "version": "1.7.20",
+          "version": "2.0.0",
+          "abi": "any",
+          "url": "https://github.com/Beichenger/yeyujianghu/releases/download/v2.0.0/yeyujianghu-v2.0.0-any.vpm",
+          "size": 17047608,
+          "sha256": "c6d8c67375dd29abf3c7204c4a07c90b519e91b74cb8b71a0ae4bc1b62466f1a",
+          "minSdk": 26,
+          "sdk": 12,
+          "publishedAt": "2026-12-31T10:33:42Z",
+          "notes": "正式发布版：战斗演出与场景氛围升级、自动战斗全自动、大地图捏合缩放、文案精简。"
+        },
+        {
+          "version": "1.7.20",
           "abi": "any",
           "url": "https://github.com/Beichenger/yeyujianghu/releases/download/v1.7.20/yeyujianghu-v1.7.20-any.vpm",
           "size": 16546699,
