@@ -42,11 +42,12 @@ FORMAL_SIGNER_SHA256 = "c557d9ec07d1543f8542f5faaa9d0c4238f8400b1ab058b4829a7551
 ABI = "arm64-v8a"
 # Plugins that are not embedded as seed packages in the APK.
 PLUGIN_IDS = ["ijk", "node", "zhuiju", "nodeprojects", "ssh", "webpages",
-              "novel", "comic", "audio", "demo"]
+              "novel", "comic", "audio", "demo", "download"]
 # Display names/descriptions for capability plugins whose manifest has none.
 DISPLAY = {
     "ijk": ("IJK 播放器", "IJK 播放引擎，未内置，按需安装。"),
     "node": ("Node.js 运行时", "Node.js 接口与项目运行支持，未内置，按需安装。"),
+    "download": ("离线下载", "离线下载：选集下载、多线程续传、边下边播，未内置，按需安装。"),
 }
 
 
